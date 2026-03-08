@@ -1,0 +1,19 @@
+2026-03-08 21:16:10,241 - FilesystemWatcher - INFO - Drop folder: ..\Inbox
+2026-03-08 21:16:10,242 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-08 21:16:10,242 - FilesystemWatcher - INFO - Drop folder: ..\Inbox
+2026-03-08 21:16:10,245 - FilesystemWatcher - INFO - Watching for new files in ..\Inbox
+2026-03-08 21:16:10,245 - FilesystemWatcher - ERROR - Fatal error: name 'time' is not defined
+Traceback (most recent call last):
+  File "D:\hackathon-0\bronze-tier\AI_Employee_Vault\scripts\filesystem_watcher.py", line 254, in run
+    time.sleep(self.check_interval)
+    ^^^^
+NameError: name 'time' is not defined. Did you forget to import 'time'?
+2026-03-08 21:16:10,265 - FilesystemWatcher - INFO - Observer stopped
+2026-03-08 21:18:48,470 - FilesystemWatcher - INFO - Drop folder: ..\Inbox
+2026-03-08 21:18:48,471 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-08 21:18:48,471 - FilesystemWatcher - INFO - Drop folder: ..\Inbox
+2026-03-08 21:18:48,473 - FilesystemWatcher - INFO - Watching for new files in ..\Inbox
+2026-03-08 21:32:11,485 - FilesystemWatcher - INFO - Copied file to vault: test_helloworld.md
+2026-03-08 21:32:11,486 - FilesystemWatcher - INFO - Created action file: FILE_test_helloworld.md_1772987531.md
+2026-03-08 21:51:04,702 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-08 21:51:04,704 - FilesystemWatcher - INFO - Observer stopped

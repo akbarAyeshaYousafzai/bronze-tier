@@ -1,0 +1,26 @@
+# AI Employee - Python Dependencies
+# Bronze Tier - Foundation
+
+# Core dependencies for watchers and orchestrator
+watchdog>=4.0.0
+python-dotenv>=1.0.0
+
+# Optional: Gmail API (for Gmail Watcher - Silver Tier+)
+# google-api-python-client>=2.100.0
+# google-auth-httplib2>=0.1.0
+# google-auth-oauthlib>=1.1.0
+
+# Optional: WhatsApp Web automation (for WhatsApp Watcher - Silver Tier+)
+# playwright>=1.40.0
+
+# Optional: HTTP requests for API integrations
+requests>=2.31.0
+
+# Optional: YAML parsing for frontmatter
+pyyaml>=6.0.1
+
+# Development dependencies
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# black>=23.0.0
+# flake8>=6.1.0
